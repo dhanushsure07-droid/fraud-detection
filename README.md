@@ -60,3 +60,4 @@ Compatible with the [Kaggle Credit Card Fraud dataset](https://www.kaggle.com/da
 | POST | `/train` | Upload CSV and train model |
 | GET | `/history` | Get prediction history |
 | GET | `/stats` | Get fraud statistics |
+# fraud-detetction
